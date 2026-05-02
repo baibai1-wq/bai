@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sentinel"
+version = "1.0.0"
+description = "AI-powered code review and auto-fix assistant with multi-agent architecture"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Sentinel Team"}]
+dependencies = [
+    "anthropic>=0.39.0",
+    "rich>=13.0.0",
+]
+
+[project.scripts]
+sentinel = "sentinel.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pytest-cov"]
